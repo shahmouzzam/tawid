@@ -67,6 +67,4 @@ The script now reports it as `app_not_recognised`.
 
 This is one real payment, so the time is not an average. No real provider or real money has been used.
 
-## AI disclosure
 
-The code in this folder was written by Claude (Anthropic) under the entrant's direction.
